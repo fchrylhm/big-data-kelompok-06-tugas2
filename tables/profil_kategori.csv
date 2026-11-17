@@ -1,0 +1,14 @@
+kolom,level,n_spasi_tepi,n_varian_kapitalisasi
+Parental_Involvement,High | Low | Medium,0,0
+Access_to_Resources,High | Low | Medium,0,0
+Motivation_Level,High | Low | Medium,0,0
+Family_Income,High | Low | Medium,0,0
+Teacher_Quality,High | Low | Medium,0,0
+Parental_Education_Level,College | High School | Postgraduate,0,0
+Distance_from_Home,Far | Moderate | Near,0,0
+Extracurricular_Activities,No | Yes,0,0
+Internet_Access,No | Yes,0,0
+Learning_Disabilities,No | Yes,0,0
+School_Type,Private | Public,0,0
+Gender,Female | Male,0,0
+Peer_Influence,Negative | Neutral | Positive,0,0

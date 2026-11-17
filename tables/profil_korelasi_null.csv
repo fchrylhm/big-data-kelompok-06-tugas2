@@ -1,0 +1,4 @@
+,Teacher_Quality,Parental_Education_Level,Distance_from_Home
+Teacher_Quality,1.0,0.036,0.017
+Parental_Education_Level,0.036,1.0,-0.012
+Distance_from_Home,0.017,-0.012,1.0

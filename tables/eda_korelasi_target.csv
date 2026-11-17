@@ -1,0 +1,14 @@
+variabel,jenis,pearson_r,spearman_rho,p_pearson
+Attendance,numerik,0.5812,0.6724,0.0
+Hours_Studied,numerik,0.4456,0.481,0.0
+Previous_Scores,numerik,0.1751,0.1919,0.0
+Access_to_Resources,ordinal,0.1698,0.1873,0.0
+Parental_Involvement,ordinal,0.1572,0.1722,0.0
+Tutoring_Sessions,numerik,0.1565,0.1639,0.0
+Parental_Education_Level,ordinal,0.1039,0.1149,0.0
+Family_Income,ordinal,0.0945,0.0981,0.0
+Distance_from_Home,ordinal,-0.089,-0.0985,0.0
+Motivation_Level,ordinal,0.087,0.0936,0.0
+Teacher_Quality,ordinal,0.0767,0.0824,0.0
+Physical_Activity,numerik,0.0278,0.0291,0.0237
+Sleep_Hours,numerik,-0.017,-0.0076,0.1671

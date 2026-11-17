@@ -1,0 +1,22 @@
+{
+  "dataset": "Student Performance Factors",
+  "publisher": "Kaggle - lainguyn123",
+  "url": "https://www.kaggle.com/datasets/lainguyn123/student-performance-factors",
+  "license": "CC0 1.0 Universal (Public Domain)",
+  "tanggal_akses_pertama": "2026-09-06 (Tugas 1)",
+  "tanggal_verifikasi_ulang": "2026-11-16",
+  "metode": "verifikasi berkas lokal di data/raw/",
+  "parameter": {
+    "slug": "lainguyn123/student-performance-factors",
+    "berkas": "StudentPerformanceFactors.csv",
+    "encoding": "utf-8",
+    "pemisah": ",",
+    "akhir_baris": "CRLF"
+  },
+  "versi_kaggle": "ISI MANUAL dari halaman dataset (nomor versi tidak tersimpan di dalam berkas CSV)",
+  "ukuran_byte": 641949,
+  "jumlah_baris": 6607,
+  "jumlah_kolom": 20,
+  "sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+  "sha256_sesuai_harapan": true
+}

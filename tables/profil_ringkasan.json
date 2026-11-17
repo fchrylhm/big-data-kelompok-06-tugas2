@@ -1,0 +1,27 @@
+{
+  "n_rows": 6607,
+  "n_cols": 20,
+  "baris_dengan_null": 229,
+  "pola_null_per_baris": {
+    "0": 6378,
+    "1": 223,
+    "2": 6
+  },
+  "duplikat_baris_penuh": 0,
+  "duplikat_fitur_saja": 0,
+  "label": {
+    "min": 55,
+    "max": 101,
+    "mean": 67.24,
+    "median": 67.0,
+    "std": 3.89,
+    "n_di_atas_100": 1,
+    "n_null": 0,
+    "n_nilai_non_integer": 0
+  },
+  "baris_skor_di_atas_100": [
+    1525
+  ],
+  "skema_sesuai": true,
+  "kolom_tak_terduga": []
+}

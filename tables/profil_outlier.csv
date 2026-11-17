@@ -1,0 +1,8 @@
+kolom,batas_bawah_iqr,batas_atas_iqr,n_outlier_bawah,n_outlier_atas,n_|z|>3,min,max,n_di_luar_rentang_logis
+Hours_Studied,4.0,36.0,21,22,25,1,44,0
+Attendance,40.0,120.0,0,0,0,60,100,0
+Sleep_Hours,3.0,11.0,0,0,0,4,10,0
+Previous_Scores,25.5,125.5,0,0,0,50,100,0
+Tutoring_Sessions,-0.5,3.5,0,430,26,0,8,0
+Physical_Activity,-1.0,7.0,0,0,0,0,6,0
+Exam_Score,59.0,75.0,28,76,52,55,101,1

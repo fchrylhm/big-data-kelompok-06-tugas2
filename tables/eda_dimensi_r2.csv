@@ -1,0 +1,5 @@
+dimensi,n_variabel,r2_cv_mean,r2_cv_std
+Individual/akademik,10,0.6252,0.0921
+Keluarga/sosial-ekonomi,5,0.0772,0.0148
+Sekolah/lingkungan,4,0.0228,0.0098
+Semua variabel,19,0.7378,0.1014

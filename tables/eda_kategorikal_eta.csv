@@ -1,0 +1,14 @@
+variabel,eta_kuadrat,p_kruskal,mean_Low,mean_Medium,mean_High,mean_High School,mean_College,mean_Postgraduate,mean_Near,mean_Moderate,mean_Far,mean_No,mean_Yes,mean_Public,mean_Private,mean_Female,mean_Male,mean_Negative,mean_Neutral,mean_Positive
+Access_to_Resources,0.0288,0.0,66.2034,67.1341,68.0922,,,,,,,,,,,,,,,
+Parental_Involvement,0.025,0.0,66.3575,67.0982,68.0928,,,,,,,,,,,,,,,
+Parental_Education_Level,0.011,0.0,,,,66.8977,67.3157,67.9709,,,,,,,,,,,,
+Peer_Influence,0.0102,0.0,,,,,,,,,,,,,,,,66.5643,67.1979,67.6228
+Family_Income,0.0089,0.0,66.8484,67.335,67.8416,,,,,,,,,,,,,,,
+Distance_from_Home,0.0079,0.0,,,,,,,67.4938,66.981,66.4574,,,,,,,,,
+Motivation_Level,0.0077,0.0,66.7517,67.3306,67.7043,,,,,,,,,,,,,,,
+Learning_Disabilities,0.0072,0.0,,,,,,,,,,67.349,66.2705,,,,,,,
+Teacher_Quality,0.0061,0.0,66.7534,67.1002,67.6764,,,,,,,,,,,,,,,
+Extracurricular_Activities,0.0041,0.0,,,,,,,,,,66.9314,67.4416,,,,,,,
+Internet_Access,0.0027,0.0,,,,,,,,,,66.5331,67.2929,,,,,,,
+School_Type,0.0001,0.3486,,,,,,,,,,,,67.2127,67.2877,,,,,
+Gender,0.0,0.5481,,,,,,,,,,,,,,67.2445,67.2289,,,

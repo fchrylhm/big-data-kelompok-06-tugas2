@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+reportlab
+pillow
+tabulate
+kagglehub   # opsional, hanya untuk unduh otomatis

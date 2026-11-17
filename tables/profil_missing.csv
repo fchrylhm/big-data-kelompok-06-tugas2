@@ -1,0 +1,4 @@
+kolom,n_null,pct,mean_skor_null,mean_skor_terisi,p_mann_whitney
+Teacher_Quality,78,1.18,66.64,67.24,0.17
+Parental_Education_Level,90,1.36,67.06,67.24,0.5808
+Distance_from_Home,67,1.01,66.43,67.24,0.1238

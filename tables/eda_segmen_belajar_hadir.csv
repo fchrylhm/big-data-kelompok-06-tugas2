@@ -1,0 +1,5 @@
+Belajar,Hadir,count,mean,std
+Belajar rendah,Hadir rendah,1500,63.79,3.11
+Belajar rendah,Hadir tinggi,1579,67.7,3.17
+Belajar tinggi,Hadir rendah,1754,66.55,3.08
+Belajar tinggi,Hadir tinggi,1774,70.41,3.02
