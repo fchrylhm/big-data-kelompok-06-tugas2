@@ -1,0 +1,4 @@
+split,n,persen,rata_rata_skor,sd_skor,maks_skor,n_skor_di_atas_75,Rendah_%,Sedang_%,Tinggi_%,p_KS_vs_train
+train,4624,70.0,67.23,3.87,100,55,43.6,31.8,24.6,1.0
+validation,991,15.0,67.205,3.672,99,8,43.7,31.8,24.5,1.0
+test,992,15.0,67.292,4.184,99,13,43.6,31.8,24.6,1.0

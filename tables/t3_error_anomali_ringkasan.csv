@@ -1,0 +1,2 @@
+n_anomali,persen,residual_min,residual_maks,residual_rata,semua_positif,skor_min,skor_maks,skor_rata,maks_|residual|_baris_lain,sd_residual_baris_lain,mae_baris_lain,rata_residual_baris_lain
+50,0.7567731194187982,14.888228006643075,30.03221070106173,22.501002257488516,True,78,100,89.2,1.6095895815562784,0.34740452565830976,0.3144449543969214,-0.17107651600628898

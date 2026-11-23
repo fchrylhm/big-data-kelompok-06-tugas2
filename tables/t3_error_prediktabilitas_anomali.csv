@@ -1,0 +1,2 @@
+n_anomali,AUC_Regresi logistik,AUC_Random Forest,p_min,n_uji,ambang_Bonferroni
+50,0.4518072289156627,0.5612322708555743,0.0203995721988823,19,0.002631578947368421

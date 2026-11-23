@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "versi_data_sha256_raw": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+  "split": {
+    "train": 4624,
+    "validation": 991,
+    "test": 992
+  },
+  "fitur": [
+    "Hours_Studied",
+    "Attendance",
+    "Previous_Scores",
+    "Motivation_Level",
+    "Sleep_Hours",
+    "Physical_Activity",
+    "Tutoring_Sessions",
+    "Extracurricular_Activities_Yes",
+    "Learning_Disabilities_Yes",
+    "Gender_Male",
+    "Parental_Involvement",
+    "Family_Income",
+    "Parental_Education_Level",
+    "Access_to_Resources",
+    "Internet_Access_Yes",
+    "Teacher_Quality",
+    "School_Type_Private",
+    "Distance_from_Home",
+    "Peer_Influence_Neutral",
+    "Peer_Influence_Positive"
+  ],
+  "n_fitur": 20,
+  "target": "Exam_Score",
+  "rf_regresi": {
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "max_features": 0.33,
+    "n_estimators_tuning": 200,
+    "n_estimators_final": 500,
+    "dipilih_dari": "RMSE validation terendah"
+  },
+  "rf_klasifikasi": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "dipilih_dari": "macro-F1 validation tertinggi"
+  },
+  "cv": "RepeatedKFold 5 lipatan x 3 ulangan pada dev (train+validation)",
+  "bootstrap": "2000 resampel persentil 95% (regresi); 1000 (klasifikasi)",
+  "lingkungan": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6"
+  },
+  "waktu_jalan_detik": 104.3
+}

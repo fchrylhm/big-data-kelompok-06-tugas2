@@ -1,0 +1,10 @@
+# Versi yang dipakai untuk menghasilkan seluruh tabel/figur (Python 3.12.3, Linux)
+pandas==3.0.6
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+reportlab==5.0.1
+pillow==13.0.0
+tabulate==0.10.0
