@@ -1,0 +1,4 @@
+skenario,n_atribut,n_kombinasi,k_minimum,k_median,persen_baris_k_kurang_5,persen_baris_k_kurang_10,n_baris_unik_k1
+"S1 demografis dasar (Gender, School_Type, Family_Income)",3,12,151,773.0,0.0,0.0,0
+"S2 + pendidikan orang tua, jarak rumah",5,108,2,105.0,0.17,0.79,0
+"S3 + kesulitan belajar, akses internet, ekstrakurikuler",8,569,1,35.0,9.58,18.84,136

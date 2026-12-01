@@ -1,0 +1,15 @@
+# Revisi hasil Tugas 1 dan Tugas 2 (dikerjakan pada Tugas 3)
+
+| Bagian | Temuan | Revisi |
+|-------------|--------------------|--------------------------|
+| T1 Proposal 1.4 (pertanyaan 3 dan 4) | Pertanyaan 3 (akurasi regresi) dan 4 (pengelompokan) belum terjawab pada Tugas 1-2. | Dijawab pada Tugas 3: MAE 0,55 poin dan R² 0,63 pada test (CV 0,75); K-Means tidak menemukan klaster bermakna. |
+| T1 Proposal 5.3-5.4 (metode dan metrik) | Hanya R², RMSE, MAE, dan satu pembagian latih-uji; K-Means 'opsional'. | Ditambah model dummy, regresi robust Huber, klasifikasi (logistik, RF), validation terpisah, CI bootstrap, validasi silang berulang, 30 seed, uji fairness; K-Means dikerjakan. |
+| T1 Proposal 3.3 (sensitivitas data) | Risiko privasi 'rendah' tanpa pengukuran. | Dikuantifikasi: dengan 8 atribut demografis ada 136 siswa unik (k = 1) dan 9,6% baris dengan k < 5. 'Rendah' hanya berlaku untuk data publik apa adanya. |
+| T1 Draf Tinjauan Pustaka | Studi dirujuk tanpa judul/sitasi; satu studi (tekanan teman sebaya pada siswa SMA) tidak dapat ditelusuri. | Daftar pustaka terverifikasi ditambahkan (Long & Chen 2025; Glassow & Jerrim 2022; Sirin 2005; Credé dkk. 2010; Cortez & Silva 2008). Studi teman sebaya tidak disitasi sampai sumbernya ditemukan. |
+| T1 Proposal 2 dan Data Card (URL) | Penulisan URL Kaggle pada PDF Tugas 1 tidak memuat tanda hubung (`studentperformancefactors`). | Gunakan URL kanonik https://www.kaggle.com/datasets/lainguyn123/student-performance-factors (sudah dipakai sejak Tugas 2). |
+| T1 Proposal 6 (struktur repositori) | Berkas LICENSE dan `docs/milestones/tugas-1/` dijanjikan, tetapi tidak ada pada repositori Tugas 2. | LICENSE (MIT untuk kode; data tetap CC0) dan berkas Tugas 1 ditambahkan pada repositori ini. |
+| T2 Bagian 3.4 dan 3.5 (outlier `Exam_Score`) | 104 titik di luar batas IQR disebut 'ekor distribusi yang memang panjang' dan 'masuk akal secara substantif'. | Dikoreksi: 50 baris (0,76%) adalah skor anomali yang tidak dapat dijelaskan fitur mana pun (residual +15 sampai +30; AUC prediksi 0,56). Tetap dipertahankan di data terolah, dilaporkan terpisah, dan ditangani lewat MAE/Huber. |
+| T2 Bagian 5.4 (acuan R² ≈ 0,74) | R² validasi silang 0,74 dipakai sebagai acuan awal. | Direvisi: R² bergantung pada jumlah anomali (test 0,63; validation 0,80; 30 seed 0,59-0,86). MAE dan median galat dilaporkan sebagai metrik utama. |
+| T2 Bagian 8 (analisis sensitivitas `_was_missing`) | Disarankan, belum dikerjakan. | Dikerjakan: imputasi modus, penanda missing, dan pembuangan baris diimputasi mengubah MAE < 0,005 poin. |
+| T2 Bagian 3.7 (`Performance_Level`) | Batas tertil dihitung dari seluruh data. | Dicatat sebagai keterbatasan kecil (dua bilangan bulat tetap: 66 dan 69); label tidak dipakai sebagai fitur. |
+| T2 laporan PDF (URL release) | URL release tercetak sebagai `https://github.com///releases/tag/tugas-2`. | Diperbaiki menjadi https://github.com/fchrylhm/big-data-kelompok-06-tugas2/releases/tag/tugas-2 (pada versi Ayyubi; versi Muhamad Fahri Ilham perlu dicetak ulang dengan skrip `06_build_report.py`). |

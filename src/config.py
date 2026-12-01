@@ -59,3 +59,11 @@ DIMENSIONS = {
     "Sekolah/lingkungan": ["Teacher_Quality", "School_Type", "Distance_from_Home",
                            "Peer_Influence"],
 }
+
+# ---------------- Tugas 3: pemodelan dan evaluasi ----------------
+SEED = 42                       # satu seed untuk seluruh eksperimen Tugas 3
+SPLIT = PROC_DIR / "split_assignment.csv"
+VAL_SIZE, TEST_SIZE = 0.15, 0.15  # train 70% / validation 15% / test 15%
+LEVEL_CUTS = (66, 69)           # batas Performance_Level dari Tugas 2: <=66, 67-69, >=70
+MS = ROOT / "docs" / "milestones" / "tugas-3"
+MS.mkdir(parents=True, exist_ok=True)

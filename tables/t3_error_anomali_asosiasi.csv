@@ -1,0 +1,20 @@
+variabel,uji,p,ringkas,lolos_Bonferroni
+Hours_Studied,Mann-Whitney,0.7811824183467916,rata-rata anomali 19.42 vs lainnya 19.98,False
+Attendance,Mann-Whitney,0.49261854659992865,rata-rata anomali 78.88 vs lainnya 79.99,False
+Previous_Scores,Mann-Whitney,0.4687222059414128,rata-rata anomali 73.58 vs lainnya 75.08,False
+Sleep_Hours,Mann-Whitney,0.4125967612963616,rata-rata anomali 6.84 vs lainnya 7.03,False
+Tutoring_Sessions,Mann-Whitney,0.8732851427152499,rata-rata anomali 1.46 vs lainnya 1.49,False
+Physical_Activity,Mann-Whitney,0.0203995721988823,rata-rata anomali 2.64 vs lainnya 2.97,False
+Gender,Chi-kuadrat,0.9168442997506068,Female 0.79%; Male 0.73%,False
+School_Type,Chi-kuadrat,0.40410101474501403,Private 0.6%; Public 0.83%,False
+Family_Income,Chi-kuadrat,0.2717082691105542,High 1.1%; Low 0.71%; Medium 0.64%,False
+Learning_Disabilities,Chi-kuadrat,0.04975205980488196,No 0.68%; Yes 1.44%,False
+Internet_Access,Chi-kuadrat,0.6974223283301333,No 1.0%; Yes 0.74%,False
+Parental_Involvement,Chi-kuadrat,0.6089327349628365,High 0.84%; Low 0.9%; Medium 0.65%,False
+Access_to_Resources,Chi-kuadrat,0.9392506568227182,High 0.81%; Low 0.76%; Medium 0.72%,False
+Motivation_Level,Chi-kuadrat,0.5537453807344153,High 0.99%; Low 0.67%; Medium 0.72%,False
+Peer_Influence,Chi-kuadrat,0.8794212291364262,Negative 0.65%; Neutral 0.77%; Positive 0.8%,False
+Teacher_Quality,Chi-kuadrat,0.5797620813368113,High 0.92%; Low 0.76%; Medium 0.67%,False
+Parental_Education_Level,Chi-kuadrat,0.9330393277516933,College 0.8%; High School 0.75%; Postgraduate 0.69%,False
+Distance_from_Home,Chi-kuadrat,0.35855030955527645,Far 1.22%; Moderate 0.7%; Near 0.71%,False
+Extracurricular_Activities,Chi-kuadrat,0.28465025470612604,No 0.6%; Yes 0.86%,False

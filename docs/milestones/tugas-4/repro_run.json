@@ -1,0 +1,7 @@
+{"penguji": "penulis kode Tugas 3 (Ayyubi Wibowo Sentosa), direktori kosong terpisah", "mesin": "Linux (sandbox), 1 inti CPU, tanpa akses internet", "python": "3.12.3",
+ "waktu_detik": {"01_acquire": 1, "02_profile": 1, "03_clean": 0, "04_eda": 5, "05_data_dictionary": 1, "07_split": 1, "08_models": 90, "09_error_analysis": 15, "10_importance": 85, "11_sensitivity": 16, "12_clustering": 9, "13_fairness": 25, "14_privacy": 0, "15_build_t3": 6},
+ "masalah": [
+  {"masalah": "04_eda.py gagal (FileNotFoundError) saat dijalankan dari folder src/", "penyebab": "path relatif 'data/raw/StudentPerformanceFactors.csv' hanya valid jika dijalankan dari akar repositori", "perbaikan": "memakai config.RAW (path absolut dari lokasi berkas)", "status": "selesai"},
+  {"masalah": "Nama berkas confusion matrix berubah tiap eksekusi (pada versi awal 08_models.py)", "penyebab": "nama dibentuk dengan hash() Python yang diacak per proses", "perbaikan": "kamus SLUG tetap", "status": "selesai (ditemukan sebelum rilis)"},
+  {"masalah": "Pembuatan PDF gagal: lmodern.sty tidak ada", "penyebab": "templat pandoc memuat paket lmodern, tidak terpasang pada TeX Live minimal", "perbaikan": "stub docs/templates/lmodern.sty; font diatur xelatex (DejaVu)", "status": "selesai"},
+  {"masalah": "Tabel gagal dirender (AttributeError 'float' ... 'replace')", "penyebab": "pandas 3: astype(str) mempertahankan NaN; nilai 'None' pada max_depth dibaca sebagai NaN", "perbaikan": "fillna('tanpa batas') pada md_table", "status": "selesai"}]}

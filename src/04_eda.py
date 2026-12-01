@@ -11,7 +11,7 @@ from scipy import stats
 from sklearn.linear_model import LinearRegression
 from sklearn.model_selection import KFold, cross_val_score
 
-from config import (BINARY, CLEAN, DIMENSIONS, FIG, MODEL, NUMERIC, ORDINAL, TAB, TARGET)
+from config import (BINARY, CLEAN, RAW, DIMENSIONS, FIG, MODEL, NUMERIC, ORDINAL, TAB, TARGET)
 
 warnings.filterwarnings("ignore")
 sns.set_theme(style="whitegrid", font_scale=0.95)
@@ -167,7 +167,7 @@ plt.title("Rata-rata Exam_Score per segmen"); plt.ylabel(""); plt.xlabel(""); sa
 
 # F10 pola missing
 fig, ax = plt.subplots(figsize=(6.5, 3))
-raw = pd.read_csv("data/raw/StudentPerformanceFactors.csv")
+raw = pd.read_csv(RAW)
 sns.barplot(x=raw.isna().sum()[raw.isna().sum() > 0].index, y=raw.isna().sum()[raw.isna().sum() > 0].values, color="#cb4335", ax=ax)
 ax.set(title="Jumlah nilai kosong per kolom (data mentah)", ylabel="n"); save("fig10_missing.png")
 
