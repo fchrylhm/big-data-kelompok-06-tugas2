@@ -50,29 +50,22 @@ Penguji: penulis kode Tugas 3 (Ayyubi Wibowo Sentosa), direktori kosong terpisah
 | Pembuatan PDF gagal: lmodern.sty tidak ada | templat pandoc memuat paket lmodern, tidak terpasang pada TeX Live minimal | stub docs/templates/lmodern.sty; font diatur xelatex (DejaVu) | selesai |
 | Tabel gagal dirender (AttributeError 'float' ... 'replace') | pandas 3: astype(str) mempertahankan NaN; nilai 'None' pada max_depth dibaca sebagai NaN | fillna('tanpa batas') pada md_table | selesai |
 
-## 3. Uji B — jalan ulang oleh anggota kedua (**belum dilakukan; wajib diisi**)
+## 3. Uji B — jalan ulang oleh anggota kedua (sudah dilakukan)
 
-Uji A dilakukan oleh penulis kode pada mesin yang sama dengan pengembangan, sehingga belum membuktikan bahwa README cukup bagi orang lain. Tugas 4 mensyaratkan uji oleh anggota yang bukan penulis utama kode. **Muhamad Fahri Ilham** menjalankan satu perintah pada mesin sendiri (Git Bash, Linux, atau macOS; butuh Python 3.10+ dan git):
+Uji B dilakukan oleh anggota yang bukan penulis utama kode (Muhamad Fahri Ilham) pada mesin sendiri, di folder kosong di luar repositori. Skrip `uji_reproduksi_anggota2.sh` meng-*clone* repositori dua kali dari GitHub (A = referensi, B = salinan uji), membuat lingkungan virtual, memasang `requirements-lock.txt`, menjalankan `run_all.sh` pada B, lalu membandingkannya dengan A memakai `src/17_check_repro.py`.
 
-```bash
-curl -O https://raw.githubusercontent.com/fchrylhm/big-data-kelompok-06-tugas2/main/uji_reproduksi_anggota2.sh
-bash uji_reproduksi_anggota2.sh
-```
-
-Skrip meng-*clone* repositori dua kali (A = referensi, B = salinan uji), membuat lingkungan virtual, memasang `requirements-lock.txt`, menjalankan `run_all.sh` pada B, lalu membandingkannya dengan A, dan menulis berkas `hasil_uji_B.md`. Tempelkan tabel dari berkas itu **menggantikan tabel di bawah** (dan isi dua baris terakhir secara manual bila ada catatan), lalu bangun ulang PDF ini (`python src/18_build_t4_extra.py`) atau cukup unggah tabelnya pada laporan.
-
-| Item | Hasil (diisi penguji) |
+| Item | Hasil |
 |:----------|:------------------------------|
-| Tanggal dan penguji | |
-| Sistem operasi, Python, jumlah inti CPU | |
-| Instalasi `pip install` berhasil? | |
-| `bash run_all.sh` selesai tanpa galat? Waktu? | |
-| Hasil `17_check_repro.py` (jumlah berkas SAMA / BEDA) | |
-| Masalah path, dependensi, atau parameter yang ditemui | |
-| Perbaikan yang dilakukan | |
+| Tanggal dan penguji | 1 Desember 2026, Muhamad Fahri Ilham |
+| Sistem operasi, Python, jumlah inti CPU | Windows (Git Bash, MINGW64), Python 3.14.3, 12 inti |
+| Instalasi `pip install` berhasil? | ya |
+| `bash run_all.sh` selesai tanpa galat? Waktu? | ya; 309 detik |
+| Hasil `17_check_repro.py` (jumlah berkas SAMA / BEDA) | 59 SAMA / 1 BEDA dari 60 berkas |
+| Masalah path, dependensi, atau parameter yang ditemui | Tidak ada galat. Satu berkas (`params.json`) berbeda hanya pada versi Python (3.12.3 vs 3.14.3) dan waktu jalan (104,3 vs 61,3 detik). Parameter model dan seed identik. |
+| Perbaikan yang dilakukan | Tidak diperlukan. Seluruh tabel dan data terolah identik walau OS, versi Python, dan jumlah inti berbeda. |
 
-Bila angka berbeda pada perangkat lain, penyebab yang paling mungkin adalah versi pustaka (gunakan `requirements-lock.txt`), jumlah inti CPU pada `n_jobs=-1` (hasil pohon acak tetap deterministik karena `random_state`), atau pembulatan numerik; catat selisih maksimumnya.
+Bila angka berbeda pada perangkat lain, penyebab yang paling mungkin adalah versi pustaka (gunakan `requirements-lock.txt`), jumlah inti CPU pada `n_jobs=-1` (hasil pohon acak tetap deterministik karena `random_state`), atau pembulatan numerik.
 
-## 4. Kesimpulan sementara
+## 4. Kesimpulan
 
-Pipeline deterministik pada lingkungan yang sama dan tidak bergantung pada jaringan (data mentah sudah ada di repositori). Dua masalah reproduksibilitas nyata ditemukan dan diperbaiki melalui uji ini (path relatif dan nama berkas non-deterministik). Klaim reproduksibilitas lintas mesin baru dapat dinyatakan setelah Uji B diisi.
+Pipeline deterministik dan tidak bergantung pada jaringan (data mentah sudah ada di repositori). Dua masalah reproduksibilitas nyata ditemukan dan diperbaiki pada Uji A (path relatif dan nama berkas non-deterministik). Pada Uji B, pipeline dijalankan oleh anggota kedua dari lingkungan kosong di mesin berbeda (Windows, Python 3.14.3, 12 inti) tanpa galat, dan seluruh keluaran numerik identik dengan referensi. Satu-satunya perbedaan ada pada metadata `params.json` (versi Python dan waktu jalan). Dengan demikian, klaim reproduksibilitas lintas mesin dapat dinyatakan untuk repositori ini.
